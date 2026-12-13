@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Videsh Pundir – Full Stack Java Developer</title>
+<meta name="claude:search" content="A personal developer portfolio website for a Full Stack Java Developer. Visitors read a summary, skills, work experience, projects and education, and find contact details. It has a sky-blue hero band with an illustrated microservices architecture diagram, like a personal resume site or developer homepage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1726);--ink:light-dark(#10223a,#e8f1fa);--mute:light-dark(#4a5d75,#9fb3c8);--sky:#4fb3e8;--skyd:light-dark(#4fb3e8,#13324f);--acc:#ff7a1a;--card:light-dark(#f2f8fd,#112238);--line:light-dark(#d8e7f3,#1f3a58)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;font-weight:600;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:28px}
+a{color:inherit}.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:72px 0}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:10px;font-weight:600;text-decoration:none;border:2px solid currentColor;background:none;font:600 15px Inter,sans-serif;color:inherit;cursor:pointer}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#fff}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--skyd);color:#fff}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px}
+nav b{font:700 20px Outfit,sans-serif;color:#10223a}
+:root[data-theme=dark] nav b{color:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) nav b{color:#fff}}
+nav .links{display:flex;gap:4px;overflow-x:auto}
+nav .links a{flex:none;padding:10px 12px;text-decoration:none;font-weight:500;color:#10223a;border-radius:8px}
+:root[data-theme=dark] nav .links a{color:#e8f1fa}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) nav .links a{color:#e8f1fa}}
+nav .links a:hover{background:rgba(255,255,255,.25)}
+@media(max-width:640px){nav b{display:none}nav .wrap{justify-content:flex-start}}
+</style>
+<nav><div class="wrap"><b>Videsh Pundir</b><div class="links scroll"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></div></div></nav>
+
+<style>
+.hero{background:var(--skyd);color:#10223a;padding:48px 0 64px}
+:root[data-theme=dark] .hero{color:#e8f1fa}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .hero{color:#e8f1fa}}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(40px,6vw,64px);font-weight:700}
+.hero .role{font:600 clamp(20px,2.4vw,26px) Outfit,sans-serif;margin:14px 0 18px}
+.hero .role span{color:#fff;background:#10223a;padding:2px 10px;border-radius:6px}
+.hero p{max-width:56ch;margin:0 0 24px;font-size:17px}
+.hero .meta{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:15px;margin-bottom:26px;font-weight:500}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.arch{width:100%;height:auto;background:rgba(255,255,255,.35);border-radius:20px;padding:8px}
+:root[data-theme=dark] .arch{background:rgba(0,0,0,.25)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .arch{background:rgba(0,0,0,.25)}}
+.arch .flow{stroke-dasharray:6 8;animation:dash 1.4s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-28}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero" id="about"><div class="wrap">
+<div>
+<h1>Videsh Pundir</h1>
+<div class="role"><span>Full Stack Java Developer</span></div>
+<p>Nearly 4 years at Wipro on enterprise applications built with Java, Spring Boot, microservices, REST APIs and SQL — fixing production defects, tuning queries and shipping releases for global clients. I build end-to-end apps with React, Spring Boot and MySQL/PostgreSQL, secured with Spring Security and JWT, and integrate GenAI (LLM APIs) into Java services.</p>
+<div class="meta"><span>Delhi, India</span><span>Open to relocation anywhere in India</span></div>
+<div class="cta"><a class="btn pri" href="#contact">Get in touch</a><a class="btn" href="#projects">See projects</a></div>
+</div>
+<svg class="arch" viewBox="0 0 560 420" role="img" aria-label="Diagram of a microservices system: React client to API Gateway, to Auth, Claims and Alerts services, with Kafka, PostgreSQL and an LLM API">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#10223a"/></marker></defs>
+<g fill="none" stroke="#10223a" stroke-width="2.2" marker-end="url(#ah)">
+<path class="flow" d="M280 76V112"/>
+<path class="flow" d="M240 160L120 212"/><path class="flow" d="M280 160V212"/><path class="flow" d="M320 160L440 212"/>
+<path class="flow" d="M120 262L240 322"/><path class="flow" d="M280 262V322"/><path class="flow" d="M440 262L330 322"/>
+<path class="flow" d="M350 212C380 180 420 160 456 124"/>
+</g>
+<g font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle">
+<rect x="200" y="28" width="160" height="48" rx="12" fill="#fff" stroke="#10223a" stroke-width="2"/><text x="280" y="50" fill="#10223a">React UI</text><text x="280" y="67" fill="#4a5d75" font-size="11" font-weight="500">JavaScript · HTML · CSS</text>
+<rect x="190" y="112" width="180" height="48" rx="12" fill="#10223a"/><text x="280" y="134" fill="#fff">API Gateway</text><text x="280" y="151" fill="#9fd6f3" font-size="11" font-weight="500">routing · auth · logging</text>
+<rect x="40" y="212" width="160" height="50" rx="12" fill="#fff" stroke="#10223a" stroke-width="2"/><text x="120" y="234" fill="#10223a">Auth service</text><text x="120" y="251" fill="#4a5d75" font-size="11" font-weight="500">Spring Security · JWT</text>
+<rect x="210" y="212" width="140" height="50" rx="12" fill="#fff" stroke="#10223a" stroke-width="2"/><text x="280" y="234" fill="#10223a">Claims API</text><text x="280" y="251" fill="#4a5d75" font-size="11" font-weight="500">Spring Boot · REST</text>
+<rect x="370" y="212" width="120" height="50" rx="12" fill="#fff" stroke="#10223a" stroke-width="2"/><text x="430" y="234" fill="#10223a">Alerts</text><text x="430" y="251" fill="#4a5d75" font-size="11" font-weight="500">event consumer</text>
+<rect x="404" y="72" width="120" height="48" rx="24" fill="#ff7a1a"/><text x="464" y="101" fill="#fff">LLM API</text>
+<rect x="150" y="322" width="120" height="50" rx="12" fill="#ff7a1a"/><text x="210" y="344" fill="#fff">Apache Kafka</text><text x="210" y="361" fill="#fff" font-size="11" font-weight="500">event streaming</text>
+<rect x="280" y="322" width="140" height="50" rx="12" fill="#10223a"/><text x="350" y="344" fill="#fff">PostgreSQL</text><text x="350" y="361" fill="#9fd6f3" font-size="11" font-weight="500">MySQL · tuned SQL</text>
+</g>
+<text x="24" y="406" font-family="Inter,sans-serif" font-size="11" fill="#10223a">The kind of system I build and support</text>
+</svg>
+</div></header>
+
+<style>
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-bottom:1px solid var(--line)}
+.figs div{padding:28px 20px;border-right:1px solid var(--line)}
+.figs div:last-child{border-right:0}
+.figs b{display:block;font:700 clamp(30px,4vw,44px) Outfit,sans-serif;line-height:1}
+.figs b.o{color:var(--acc)}
+.figs span{color:var(--mute);font-size:15px}
+@media(max-width:700px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.figs div:nth-child(2){border-right:0}.figs div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+</style>
+<div class="wrap figs">
+<div><b>~4 yrs</b><span>Java &amp; Spring Boot at Wipro</span></div>
+<div><b class="o">30%</b><span>faster API response via pagination &amp; caching</span></div>
+<div><b>L2/L3</b><span>production support for global clients</span></div>
+<div><b>Java 8–21</b><span>Spring Boot, Kafka, React</span></div>
+</div>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.sk{background:var(--card);border-radius:14px;padding:20px}
+.sk h3{font-size:19px;margin-bottom:12px}
+.sk ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.sk li{font-size:14px;padding:5px 11px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+.sk li.k{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
+</style>
+<section id="skills"><div class="wrap">
+<h2>Technical skills</h2>
+<div class="skills" id="sk"></div>
+</div></section>
+
+<style>
+#experience{background:var(--card)}
+.job{display:grid;grid-template-columns:240px minmax(0,1fr);gap:32px}
+.job .side h3{font-size:24px}
+.job .side p{margin:8px 0 0;color:var(--mute)}
+.job .side .tag{display:inline-block;margin-top:14px;font-weight:600;color:#fff;background:#10223a;padding:4px 12px;border-radius:8px;font-size:14px}
+:root[data-theme=dark] .job .side .tag{background:var(--sky);color:#0b1726}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .job .side .tag{background:var(--sky);color:#0b1726}}
+.job ul{margin:0;padding:0;list-style:none;display:grid;gap:14px}
+.job li{padding-left:22px;position:relative;max-width:70ch}
+.job li::before{content:"";position:absolute;left:0;top:.6em;width:10px;height:10px;border-radius:3px;background:var(--sky)}
+@media(max-width:760px){.job{grid-template-columns:minmax(0,1fr);gap:18px}}
+</style>
+<section id="experience"><div class="wrap">
+<h2>Experience</h2>
+<div class="job">
+<div class="side"><h3>Java Developer</h3><p>Wipro Limited · India</p><span class="tag">Mar 2023 – Present</span></div>
+<ul id="ex"></ul>
+</div>
+</div></section>
+
+<style>
+.proj{display:grid;gap:20px}
+.pc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:28px;border:1px solid var(--line);border-radius:18px;padding:28px;background:var(--bg)}
+.pc .when{font-weight:600;color:var(--acc);font-size:14px}
+.pc h3{font-size:clamp(22px,2.6vw,28px);margin:8px 0 12px}
+.pc .org{color:var(--mute);margin:0 0 14px}
+.pc .tech{display:flex;flex-wrap:wrap;gap:6px}
+.pc .tech span{font-size:13px;padding:4px 10px;border-radius:6px;background:var(--card)}
+.pc ul{margin:0;padding-left:20px;display:grid;gap:10px}
+.pc.feat{background:var(--skyd);border-color:transparent;color:#10223a}
+.pc.feat .org{color:#10223a}
+.pc.feat .tech span{background:rgba(255,255,255,.55)}
+:root[data-theme=dark] .pc.feat{color:#e8f1fa}:root[data-theme=dark] .pc.feat .org{color:#bcd3e8}:root[data-theme=dark] .pc.feat .tech span{background:rgba(0,0,0,.25)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .pc.feat{color:#e8f1fa}:root:not([data-theme=light]) .pc.feat .org{color:#bcd3e8}:root:not([data-theme=light]) .pc.feat .tech span{background:rgba(0,0,0,.25)}}
+@media(max-width:820px){.pc{grid-template-columns:minmax(0,1fr);padding:22px}}
+.flowrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:18px;font-size:13px;font-weight:600}
+.flowrow span{padding:6px 10px;border-radius:8px;background:#10223a;color:#fff}
+.flowrow i{font-style:normal;color:var(--acc);font-weight:700}
+</style>
+<section id="projects"><div class="wrap">
+<h2>Projects</h2>
+<div class="proj" id="pj"></div>
+</div></section>
+
+<style>
+#education{background:var(--card)}
+.edu{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;border-radius:18px;padding:28px;background:var(--bg);border:1px solid var(--line)}
+.edu h3{font-size:clamp(22px,2.6vw,28px)}
+.edu p{margin:8px 0 0;color:var(--mute)}
+.edu b{font:700 clamp(36px,5vw,52px) Outfit,sans-serif;color:var(--acc)}
+</style>
+<section id="education"><div class="wrap">
+<h2>Education</h2>
+<div class="edu"><div><h3>B.Tech in Information Technology</h3><p>Inderprastha Engineering College, Ghaziabad</p></div><b>78.5%</b></div>
+</div></section>
+
+<style>
+#contact{background:#10223a;color:#fff}
+#contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
+#contact p{max-width:52ch;color:#c9dbec;margin:0}
+.ct{display:grid;gap:12px}
+.ct div{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;background:rgba(255,255,255,.08);border-radius:12px;padding:14px 16px}
+.ct small{display:block;color:#9fd6f3;font-size:13px}
+.ct a{font-weight:600;text-decoration:none;font-size:17px;overflow-wrap:anywhere}
+.ct .btn{min-height:44px;font-size:14px;padding:0 14px;border-color:rgba(255,255,255,.5)}
+@media(max-width:760px){#contact .wrap{grid-template-columns:minmax(0,1fr)}}
+footer{background:#0b1726;color:#9fb3c8;font-size:14px;padding:20px 0}
+</style>
+<section id="contact"><div class="wrap">
+<div><h2>Let's work together</h2><p>Looking for Full Stack Java / Java Backend roles. Open to relocation anywhere in India and available for interviews.</p></div>
+<div class="ct">
+<div><span><small>Email</small><a href="mailto:videsh8814@gmail.com">videsh8814@gmail.com</a></span><button class="btn" data-c="videsh8814@gmail.com">Copy</button></div>
+<div><span><small>Phone</small><a href="tel:+919690982473">+91 96909 82473</a></span><button class="btn" data-c="+919690982473">Copy</button></div>
+<div><span><small>Location</small><span style="font-weight:600;font-size:17px">Delhi, India</span></span></div>
+</div>
+</div></section>
+<footer><div class="wrap">© 2026 Videsh Pundir · Full Stack Java Developer</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const skills=[
+['Languages',['Java 8, 11, 17','SQL','JavaScript (ES6+)','HTML5','CSS3'],['Java 8, 11, 17']],
+['Backend',['Spring Boot','Spring MVC','Spring Data JPA','Hibernate','Spring Security','JWT','RESTful APIs','Microservices','API Gateway','Struts'],['Spring Boot','Microservices']],
+['Messaging',['Apache Kafka','Event Streaming'],['Apache Kafka']],
+['Frontend',['React','HTML5','CSS3','JavaScript','Responsive UI'],['React']],
+['Databases',['MySQL','PostgreSQL','H2','SQL Query Tuning','Caching'],['SQL Query Tuning']],
+['Cloud & DevOps',['AWS (EC2, S3)','Docker','Git','GitHub','Maven','CI/CD'],['Docker']],
+['Testing & Tools',['JUnit 5','Mockito','Postman','Swagger/OpenAPI','IntelliJ IDEA','Spring Tool Suite','Eclipse','VS Code'],['JUnit 5']],
+['GenAI',['LLM API Integration','Prompt Engineering','GitHub Copilot','ChatGPT'],['LLM API Integration']],
+['Practices',['Agile/Scrum','SDLC','Production Support (L2/L3)','Root-Cause Analysis','Release Management'],['Root-Cause Analysis']]
+];
+document.getElementById('sk').innerHTML=skills.map(([t,l,k])=>`<div class="sk"><h3>${esc(t)}</h3><ul>${l.map(x=>`<li${k.includes(x)?' class="k"':''}>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+
+const ex=[
+'Resolved L2/L3 production incidents in Java/Spring Boot microservices for global clients, doing root-cause analysis from application logs and API traces and restoring service within SLA.',
+'Fixed code-level defects in Spring Boot REST APIs and service layers, shipping fixes through Git-based code review and the release process.',
+'Optimized slow SQL queries with indexing, join and query rewrites to speed up critical reports and APIs.',
+'Owned deployments, release validation and post-deployment monitoring across Dev, QA and Production.',
+'Tested and debugged REST APIs with Postman and Swagger to reproduce issues and verify fixes before release.',
+'Worked with development, QA and client teams in Agile sprints; documented fixes, known errors and runbooks to reduce repeat incidents.'
+];
+document.getElementById('ex').innerHTML=ex.map(x=>`<li>${esc(x)}</li>`).join('');
+
+const pj=[
+{f:1,when:'Personal project',t:'Secure User Management API',org:'Stateless REST API with JWT authentication and role-based access',tech:['Java 21','Spring Boot','Spring Security','JWT (JJWT)','Spring Data JPA','Hibernate','MySQL','H2','Lombok','Maven'],
+pts:['User registration and login; passwords hashed with BCrypt and never returned in responses.','Signed JWT access tokens (HS256, 1-hour expiry) issued on login and validated on every request by a custom OncePerRequestFilter.','Role-based access with @PreAuthorize, including an "admin or the user themselves" rule for user-detail endpoints.','Clean 401 / 403 / 409 responses for bad tokens, wrong roles and duplicate emails; in-memory H2 so tests run without MySQL.'],
+flow:['Login','BCrypt check','JWT issued','Filter validates','@PreAuthorize']},
+{when:'Apr 2025 – Present',t:'Healthcare Claims Processing System',org:'UnitedHealth Group · Wipro',tech:['Java','Spring Boot','Microservices','REST APIs','SQL'],
+pts:['Support and enhance a claims platform that receives, validates and tracks health insurance claims through APIs and web portals.','Debug claim-processing failures across microservices, fix data and code issues, and tune the SQL behind claim search and status APIs.','Coordinate releases and monitor services after deployment to keep claim processing stable.']},
+{when:'May 2023 – Mar 2025',t:'Gemini Application – Monitoring & Transformation Platform',org:'Wipro',tech:['Java','Struts','Spring Boot','Microservices','PostgreSQL','API Gateway','Apache Kafka'],
+pts:['Migrated a legacy Java/Struts application to Spring Boot microservices on PostgreSQL.','Implemented an API Gateway for routing, authentication and centralized logging.','Optimized APIs with pagination and caching, cutting response times by 30%.','Built Kafka-based event streaming for real-time alerts and dashboards.','Collaborated with client teams on enhancements and streamlined test automation.']}
+];
+document.getElementById('pj').innerHTML=pj.map(p=>`<article class="pc${p.f?' feat':''}"><div><div class="when">${esc(p.when)}</div><h3>${esc(p.t)}</h3><p class="org">${esc(p.org)}</p><div class="tech">${p.tech.map(x=>`<span>${esc(x)}</span>`).join('')}</div>${p.flow?`<div class="flowrow">${p.flow.map(esc).map(x=>`<span>${x}</span>`).join('<i>→</i>')}</div>`:''}</div><ul>${p.pts.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></article>`).join('');
+
+document.querySelectorAll('[data-c]').forEach(b=>b.addEventListener('click',async()=>{
+try{await navigator.clipboard.writeText(b.dataset.c);b.textContent='Copied'}catch(e){b.textContent='Select to copy'}
+setTimeout(()=>b.textContent='Copy',1800);
+}));
+}
+</script>
+</body>
+</html>
